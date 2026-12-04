@@ -46,7 +46,14 @@ window.ROOMS = [
       wifiQr24: 'images/202/wifi-qr-24g.png',
       applianceMicrowave: 'images/202/appliance-microwave-{lang}.png', // アイリスオーヤマ IMB-T178（{lang} は表示中の言語に置き換わる）
       applianceKettle: 'images/common/appliance-kettle-nitori-{lang}.png', // ニトリ AB2G01（103と202で共通）
-      applianceCoffee: 'images/202/appliance-coffee.png',
+      // ドルチェ グスト（2026-11-28に202にも設置。201と同じ機種なので201の図を共用）。ドリップコーヒーの写真 appliance-coffee.png は使わなくなった（ファイルは残してある）
+      dolceMachine: 'images/201/dolcegusto-machine.png',
+      dolceWater: 'images/201/dolcegusto-fig-water.png',
+      dolcePower: 'images/201/dolcegusto-fig-power-{lang}.png',
+      dolceLevel: 'images/201/dolcegusto-fig-level-{lang}.png',
+      dolceCapsule: 'images/201/dolcegusto-fig-capsule.png',
+      dolceBrew: 'images/201/dolcegusto-fig-brew.png',
+      dolceFinish: 'images/201/dolcegusto-fig-finish.png',
       applianceRiceCooker: 'images/202/appliance-ricecooker.jpg',
       applianceWasher: 'images/202/appliance-washer.png',
       applianceIron: 'images/202/appliance-iron.jpg' // ニトリ スチームアイロン ランス2 ES-2350（ホワイト）。ニトリネット公式の商品画像（2026-11-20）
